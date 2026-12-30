@@ -1,0 +1,7 @@
+{
+  "version": "13.71",
+  "source_page": "https://exiftool.org/",
+  "download_url": "https://downloads.sourceforge.net/project/exiftool/exiftool-13.71_64.zip",
+  "archive_sha256": "5f3fbd6803f8e5850aa7c998e3d482b7c3cd6bd2729d642cfa3d7fd85953bd09",
+  "purpose": "Read-only MakerNotes lens identity, no metadata write commands."
+}

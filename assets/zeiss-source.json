@@ -1,0 +1,32 @@
+{
+  "brand": "ZEISS",
+  "source_url": "https://www.zeiss.com/etc.clientlibs/zeiss-aem-app/jupiter/clientlibs/jupiter-components.app/resources/assets/icons/symbols/zeiss-logo.svg",
+  "source_page": "https://www.zeiss.com/corporate/en/home.html",
+  "source_file": "sources/zeiss-logo-official.svg",
+  "output_file": "zeiss.png",
+  "acquired_utc": "2026-12-29T07:52:26.608976+00:00",
+  "source_sha256": "581fb670f2645e8daa1b5303b553419c028c4fc5e4abf857d47439ec9d1c3597",
+  "output_sha256": "f8729d6774c794b59577236bee0cbb8527cec7225ab224460e42ca8a74262b9d",
+  "method": "Downloaded the official homepage SVG with PowerShell Invoke-WebRequest. Rendered the unchanged SVG using Chrome through Playwright at 1024 x 1024 with its original preserveAspectRatio behavior and transparent background; downsampled to 512 x 512 using Pillow LANCZOS. No path edits, lettering substitutions, shape redrawing, or color changes.",
+  "svg_viewbox": [
+    0,
+    0,
+    581,
+    585
+  ],
+  "official_fill_colors": [
+    "#0F2DB3",
+    "#FFFFFF"
+  ],
+  "output_dimensions": [
+    512,
+    512
+  ],
+  "output_mode": "RGBA",
+  "preserved_features": [
+    "White letter paths",
+    "ZEISS Indigo fill",
+    "Official curved lower edge",
+    "Original aspect ratio"
+  ]
+}

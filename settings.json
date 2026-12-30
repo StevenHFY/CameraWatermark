@@ -1,0 +1,9 @@
+{
+  "style": "signature",
+  "lens_typeface": "serif",
+  "lens_badge": true,
+  "footer_scale": 1.0,
+  "accent_dot": false,
+  "jpeg_quality": 96,
+  "output_folder": "水印成片"
+}

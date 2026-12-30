@@ -1,0 +1,126 @@
+{
+  "description": "Official Sony lens badges normalized for the local personal photo watermark tool.",
+  "prepared_utc": "2026-12-29T07:54:20.470847+00:00",
+  "rights": {
+    "owner": "Sony",
+    "license": "No explicit open reuse license was identified on the linked official product page.",
+    "attribution": "Official Sony G Lens and G Master logo artwork, sourced from Sony Scene7 assets.",
+    "scope": "Local personal photo watermark tool; this metadata does not grant trademark or copyright permission."
+  },
+  "notes": [
+    "The G Master badge contains a single letter G; the MASTER lettering from the full logo is intentionally excluded.",
+    "Use only for a lens whose actual model is G or G Master respectively; ordinary lenses receive no Sony G badge."
+  ],
+  "assets": [
+    {
+      "id": "g",
+      "owner": "Sony",
+      "attribution": "Sony G Lens logo",
+      "source_url": "https://sony.scene7.com/is/image/sonyglobalsolutions/glens_logo?$mediumSubImage$=",
+      "source_page": "https://www.sony.com/en-jo/lenses/lenses-by-subject",
+      "source_properties_url": "https://sony.scene7.com/is/image/sonyglobalsolutions/glens_logo?req=props",
+      "source_original_file": "sources/sony-g-original.png",
+      "source_original_dimensions": [
+        300,
+        150
+      ],
+      "scene7_original_dimensions": [
+        300,
+        150
+      ],
+      "scene7_original_content_type": "image/jpeg",
+      "output_file": "g.png",
+      "output_dimensions": [
+        110,
+        76
+      ],
+      "output_mode": "RGBA",
+      "source_crop_box": [
+        1,
+        37,
+        111,
+        113
+      ],
+      "transform": {
+        "region_of_interest": [
+          0,
+          0,
+          120,
+          150
+        ],
+        "background_removal": "4-connected edge flood fill of near-neutral exterior white; RGB minimum 245, RGB range at most 5. Enclosed white/silver lettering is retained.",
+        "component_selection": "Largest connected non-background component within left-badge region; G Master text is outside that region.",
+        "crop": "Tight nontransparent bounding box; native pixel aspect ratio preserved.",
+        "resampling": "None; Scene7 confirms native source is 300 by 150 and larger render requests would upscale.",
+        "color": "Retained every visible source RGB pixel without recoloring; transparent exterior set to RGBA 0,0,0,0."
+      },
+      "validation": {
+        "preserved_enclosed_near_white_pixels": 168,
+        "visible_rgb_matches_source": true,
+        "alpha_extrema": [
+          0,
+          255
+        ]
+      },
+      "sha256": {
+        "source": "83485854783787adf41064add68de9c770f0573b75da923cf71371142220b352",
+        "output": "6e455c8fa806b4c9e1337d9e3464fd9f44ae29d7b7bcf4eef260f219627221da"
+      }
+    },
+    {
+      "id": "gm",
+      "owner": "Sony",
+      "attribution": "Sony G Master logo",
+      "source_url": "https://sony.scene7.com/is/image/sonyglobalsolutions/gmasterlens_logo?$mediumSubImage$=",
+      "source_page": "https://www.sony.com/en-jo/lenses/lenses-by-subject",
+      "source_properties_url": "https://sony.scene7.com/is/image/sonyglobalsolutions/gmasterlens_logo?req=props",
+      "source_original_file": "sources/sony-gm-original.png",
+      "source_original_dimensions": [
+        300,
+        150
+      ],
+      "scene7_original_dimensions": [
+        300,
+        150
+      ],
+      "scene7_original_content_type": "image/jpeg",
+      "output_file": "gm.png",
+      "output_dimensions": [
+        110,
+        75
+      ],
+      "output_mode": "RGBA",
+      "source_crop_box": [
+        1,
+        37,
+        111,
+        112
+      ],
+      "transform": {
+        "region_of_interest": [
+          0,
+          0,
+          120,
+          150
+        ],
+        "background_removal": "4-connected edge flood fill of near-neutral exterior white; RGB minimum 245, RGB range at most 5. Enclosed white/silver lettering is retained.",
+        "component_selection": "Largest connected non-background component within left-badge region; G Master text is outside that region.",
+        "crop": "Tight nontransparent bounding box; native pixel aspect ratio preserved.",
+        "resampling": "None; Scene7 confirms native source is 300 by 150 and larger render requests would upscale.",
+        "color": "Retained every visible source RGB pixel without recoloring; transparent exterior set to RGBA 0,0,0,0."
+      },
+      "validation": {
+        "preserved_enclosed_near_white_pixels": 1781,
+        "visible_rgb_matches_source": true,
+        "alpha_extrema": [
+          0,
+          255
+        ]
+      },
+      "sha256": {
+        "source": "6bdd062c09ec3d85fdbd5e0400f5dc7584bac791b1015f9c0b5234a80bc0759e",
+        "output": "44a279d91be4d9b3602b1150c793f9c014b41f1ad986131fecbce47f47d2ff4f"
+      }
+    }
+  ]
+}

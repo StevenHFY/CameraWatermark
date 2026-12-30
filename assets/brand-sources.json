@@ -1,0 +1,189 @@
+{
+  "version": 1,
+  "prepared_utc": "2026-12-30T03:30:14.730354+00:00",
+  "description": "Official website logos; preserve original paths and colors. Rasterization is a deterministic build conversion, not a redraw. Any unavailable brand uses a neutral typeset label, not an invented official logo.",
+  "assets": [
+    {
+      "id": "nikon",
+      "source_page": "https://www.nikon.com/consumer/",
+      "source_url": "https://www.nikon.com/etc.clientlibs/nikoncore/clientlibs/clientlib-site/resources/img/logo.svg",
+      "source_file": "brands\\sources\\nikon.svg",
+      "source_sha256": "1c54dd72d399cf0ef511bb925372d475b039964d142deaed7cecd5183c8c305f",
+      "output_file": "brands/nikon.png",
+      "bytes": 7416,
+      "output_dimensions": [
+        180,
+        180
+      ],
+      "transform": "Deterministic rasterization and proportional resize; original colors and shape preserved. Runtime trims empty exterior margin."
+    },
+    {
+      "id": "leica",
+      "source_page": "https://leica-camera.com/en-int",
+      "source_url": "https://leica-camera.com/themes/custom/leica_redesign_theme/logo.svg",
+      "source_file": "brands\\sources\\leica.svg",
+      "source_sha256": "5edc10c74a9acbf97c18e7de2d9d332fd0d2ffb0936eea32baf20b7c653815b4",
+      "output_file": "brands/leica.png",
+      "bytes": 3972,
+      "output_dimensions": [
+        180,
+        180
+      ],
+      "transform": "Deterministic rasterization and proportional resize; original colors and shape preserved. Runtime trims empty exterior margin."
+    },
+    {
+      "id": "ricoh",
+      "source_page": "https://www.ricoh-imaging.co.jp/english/",
+      "source_url": "https://www.ricoh-imaging.co.jp/common/img/header-logo2_en.jpg",
+      "source_file": "brands\\sources\\ricoh.jpg",
+      "source_sha256": "15f1e64f2cdcead87d735676b4a9eaf8f5dd2079218b1ff58512c50fb84bd245",
+      "output_file": "brands/ricoh.png",
+      "bytes": 14924,
+      "output_dimensions": [
+        962,
+        180
+      ],
+      "transform": "Deterministic rasterization and proportional resize; original colors and shape preserved. Runtime trims empty exterior margin."
+    },
+    {
+      "id": "om_system",
+      "source_page": "https://explore.omsystem.com/us/en/",
+      "source_url": "https://nala.explore.omsystem.com/static/version1797502102/frontend/OMDigital/Hyva/en_US/images/logo.svg",
+      "source_file": "brands\\sources\\om_system.svg",
+      "source_sha256": "02fbc80b7e6f3cce0971d9609c947f807833b1d7d41cb13ec6f9602cd4352dae",
+      "output_file": "brands/om_system.png",
+      "bytes": 4148,
+      "output_dimensions": [
+        1459,
+        180
+      ],
+      "transform": "Deterministic rasterization and proportional resize; original colors and shape preserved. Runtime trims empty exterior margin."
+    },
+    {
+      "id": "panasonic",
+      "source_page": "https://shop.panasonic.com/pages/lumix-lenses",
+      "source_url": "https://shop.panasonic.com/cdn/shop/files/MicrosoftTeams-image_58.png?v=1779301603&width=2568",
+      "source_file": "brands\\sources\\panasonic.png",
+      "source_sha256": "b60aad0ae52bb594d186c4e8fefeece1af8b9d1a073b8fc84c159b008a7b2226",
+      "output_file": "brands/panasonic.png",
+      "bytes": 21845,
+      "output_dimensions": [
+        924,
+        180
+      ],
+      "transform": "Deterministic rasterization and proportional resize; original colors and shape preserved. Runtime trims empty exterior margin."
+    },
+    {
+      "id": "tamron",
+      "source_page": "https://www.tamron.com/global/consumer/",
+      "source_url": "https://www.tamron.com/common/images/logo.svg",
+      "source_file": "brands\\sources\\tamron.svg",
+      "source_sha256": "94d9fe74ab25337a7f1a5c9da90322ca5530bc60843640fcebce622d30ba0e2f",
+      "output_file": "brands/tamron.png",
+      "bytes": 9973,
+      "output_dimensions": [
+        671,
+        180
+      ],
+      "transform": "Deterministic rasterization and proportional resize; original colors and shape preserved. Runtime trims empty exterior margin."
+    },
+    {
+      "id": "viltrox",
+      "source_page": "https://viltrox.com/",
+      "source_url": "https://viltrox.com/cdn/shop/files/logo_557cb041-10ff-4a6b-83fd-cd96d60fb19e.png?v=1709278158&width=600",
+      "source_file": "brands\\sources\\viltrox.png",
+      "source_sha256": "d4ddc6eb1841114e20592c9611c4d7e1a028afc5409327c42a987297719ef4ed",
+      "output_file": "brands/viltrox.png",
+      "bytes": 8353,
+      "output_dimensions": [
+        756,
+        180
+      ],
+      "transform": "Deterministic rasterization and proportional resize; original colors and shape preserved. Runtime trims empty exterior margin."
+    },
+    {
+      "id": "laowa",
+      "source_page": "https://www.venuslens.net/",
+      "source_url": "https://www.venuslens.net/wp-content/uploads/2020/11/Logo-small-300x80.png",
+      "source_file": "brands\\sources\\laowa.png",
+      "source_sha256": "4f73600f9e5be5e71b681e15c6582f335371b00b4a3516a46c0247f6d26331cf",
+      "output_file": "brands/laowa.png",
+      "bytes": 1637,
+      "output_dimensions": [
+        675,
+        180
+      ],
+      "transform": "Deterministic rasterization and proportional resize; original colors and shape preserved. Runtime trims empty exterior margin."
+    },
+    {
+      "id": "voigtlander",
+      "source_page": "https://www.voigtlaender.de/?lang=en",
+      "source_url": "https://www.voigtlaender.de/wp-content/uploads/Voigtlaender_Logo.svg",
+      "source_file": "brands\\sources\\voigtlander.svg",
+      "source_sha256": "c06c1d219a410bc82cc9de21a1276601a39a76d2c2cc1ef25bbfac4600b07cd1",
+      "output_file": "brands/voigtlander.png",
+      "bytes": 11650,
+      "output_dimensions": [
+        968,
+        180
+      ],
+      "transform": "Deterministic rasterization and proportional resize; original colors and shape preserved. Runtime trims empty exterior margin."
+    },
+    {
+      "id": "canon",
+      "source_page": "https://global.canon/en/corporate/logo/",
+      "source_url": "https://global.canon/en/corporate/logo/img/logo_1956.png",
+      "source_file": "brands\\sources\\canon.png",
+      "source_sha256": "5d268eac37680d63439586b22fcf4ed46f84550bba819489a76c51ecd2cbf5e9",
+      "output_file": "brands/canon.png",
+      "bytes": 8492,
+      "output_dimensions": [
+        609,
+        180
+      ],
+      "transform": "Deterministic rasterization and proportional resize; original colors and shape preserved. Runtime trims empty exterior margin."
+    },
+    {
+      "id": "fujifilm",
+      "source_page": "https://www.fujifilm.com/us/en",
+      "source_url": "https://www.fujifilm.com/us/themes/custom/fujifilm_com_g2/common/img/fujifilm_corporate_logo.svg",
+      "source_file": "brands\\sources\\fujifilm.svg",
+      "source_sha256": "f800a112d6b64c454fe07970ae1b2b6a7d4eef6a663db9ab3f3e3025f039fdcd",
+      "output_file": "brands/fujifilm.png",
+      "bytes": 6113,
+      "output_dimensions": [
+        648,
+        180
+      ],
+      "transform": "Deterministic rasterization and proportional resize; original colors and shape preserved. Runtime trims empty exterior margin."
+    },
+    {
+      "id": "olympus",
+      "source_page": "https://www.olympus-global.com/",
+      "source_url": "https://www.olympus-global.com/shared/images/ci-logo-01.png",
+      "source_file": "brands\\sources\\olympus.png",
+      "source_sha256": "2f89895cda9d845705cd87e9467d3fda719f1d41cc00f720193ea9ebb4e75591",
+      "output_file": "brands/olympus.png",
+      "bytes": 1925,
+      "output_dimensions": [
+        874,
+        180
+      ],
+      "transform": "Deterministic rasterization and proportional resize; original colors and shape preserved. Runtime trims empty exterior margin."
+    },
+    {
+      "id": "tokina",
+      "source_page": "https://tokinalens.com/",
+      "source_url": "https://tokinalens.com/media/img/header_logo.svg",
+      "source_file": "brands\\sources\\tokina.svg",
+      "source_sha256": "b055402f0159d5b51110e1ae0b1393bce6cf43d8c859a92ef41dbe30a9a1fe60",
+      "output_file": "brands/tokina.png",
+      "bytes": 2095,
+      "output_dimensions": [
+        1196,
+        180
+      ],
+      "transform": "Deterministic rasterization and proportional resize; original colors and shape preserved. Runtime trims empty exterior margin."
+    }
+  ]
+}

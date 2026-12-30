@@ -1,0 +1,249 @@
+{
+  "version": "2.0.0",
+  "policy": "Camera make never identifies a lens. Mount, series and ring are independent. Unknown models retain their EXIF names and receive no guessed grade. Gold Ring and Red Badge use exact verified models only.",
+  "references": {
+    "canon": "https://www.canon.co.uk/store/buying-guides/how-to-read-canon-lens/",
+    "nikon_s": "https://www.nikonusa.com/learn-and-explore/c/products-and-innovation/s-line-a-badge-of-honor-for-nikkor-z-lenses",
+    "nikon_gold": "https://www.nikonusa.com/p/nikkor-z-600mm-f63-vr-s/20122/overview",
+    "sigma": "https://www.sigma-global.com/en/lenses/our-lenses/",
+    "tamron": "https://www.tamron.com/global/consumer/lenses/a063/",
+    "pentax": "https://www.ricoh-imaging.co.jp/english/products/star_lens/lineup/",
+    "leica_dg": "https://shop.panasonic.com/pages/lumix-lenses",
+    "fujifilm_red": "https://www.fujifilm-x.com/it-it/promotions/cashback-ottiche-xf-red-badge-2/"
+  },
+  "verified_models": [
+    {
+      "brand": "nikon",
+      "models": [
+        "AF-S NIKKOR 85mm f/1.4G",
+        "AF-S 85mm f/1.4G"
+      ],
+      "rings": [
+        "gold"
+      ],
+      "mount": "F",
+      "source": "https://imaging.nikon.com/imaging/lineup/lens/f-mount/singlefocal/normal/af-s_nikkor85mmf_14g/index.html"
+    },
+    {
+      "brand": "nikon",
+      "models": [
+        "NIKKOR Z 600mm f/6.3 VR S"
+      ],
+      "rings": [
+        "gold"
+      ],
+      "series": [
+        "S-Line"
+      ],
+      "mount": "Z",
+      "source": "https://www.nikonusa.com/p/nikkor-z-600mm-f63-vr-s/20122/overview"
+    },
+    {
+      "brand": "fujifilm",
+      "models": [
+        "XF16-55mmF2.8 R LM WR II",
+        "FUJINON XF16-55mmF2.8 R LM WR II"
+      ],
+      "rings": [
+        "red_badge"
+      ],
+      "source": "https://www.fujifilm-x.com/it-it/promotions/cashback-ottiche-xf-red-badge-2/"
+    },
+    {
+      "brand": "fujifilm",
+      "models": [
+        "XF8-16mmF2.8 R LM WR",
+        "FUJINON XF8-16mmF2.8 R LM WR"
+      ],
+      "rings": [
+        "red_badge"
+      ],
+      "source": "https://www.fujifilm-x.com/it-it/promotions/cashback-ottiche-xf-red-badge-2/"
+    },
+    {
+      "brand": "fujifilm",
+      "models": [
+        "XF100-400mmF4.5-5.6 R LM OIS WR",
+        "FUJINON XF100-400mmF4.5-5.6 R LM OIS WR"
+      ],
+      "rings": [
+        "red_badge"
+      ],
+      "source": "https://www.fujifilm-x.com/it-it/promotions/cashback-ottiche-xf-red-badge-2/"
+    },
+    {
+      "brand": "fujifilm",
+      "models": [
+        "XF150-600mmF5.6-8 R LM OIS WR",
+        "FUJINON XF150-600mmF5.6-8 R LM OIS WR"
+      ],
+      "rings": [
+        "red_badge"
+      ],
+      "source": "https://www.fujifilm-x.com/it-it/promotions/cashback-ottiche-xf-red-badge-2/"
+    },
+    {
+      "brand": "fujifilm",
+      "models": [
+        "XF200mmF2 R LM OIS WR",
+        "FUJINON XF200mmF2 R LM OIS WR"
+      ],
+      "rings": [
+        "red_badge"
+      ],
+      "source": "https://www.fujifilm-x.com/it-it/promotions/cashback-ottiche-xf-red-badge-2/"
+    },
+    {
+      "brand": "nikon",
+      "models": [
+        "AF-S NIKKOR 14-24mm f/2.8G ED",
+        "AF-S 14-24mm f/2.8G ED"
+      ],
+      "rings": [
+        "gold"
+      ],
+      "mount": "F",
+      "source": "https://imaging.nikon.com/imaging/lineup/lens/f-mount/zoom/widezoom/af-s_zoom14-24mmf_28g/",
+      "verification": "Official product photograph inspected; visible gold band.",
+      "source_image": "https://imaging.nikon.com/imaging/lineup/lens/f-mount/zoom/widezoom/af-s_zoom14-24mmf_28g/img/product_01.jpg"
+    },
+    {
+      "brand": "nikon",
+      "models": [
+        "AF-S NIKKOR 24-70mm f/2.8G ED",
+        "AF-S 24-70mm f/2.8G ED"
+      ],
+      "rings": [
+        "gold"
+      ],
+      "mount": "F",
+      "source": "https://imaging.nikon.com/imaging/lineup/lens/f-mount/zoom/normalzoom/af-s_zoom24-70mmf_28g/",
+      "verification": "Official product photograph inspected; visible gold band.",
+      "source_image": "https://imaging.nikon.com/imaging/lineup/lens/f-mount/zoom/normalzoom/af-s_zoom24-70mmf_28g/img/product_01.jpg"
+    },
+    {
+      "brand": "nikon",
+      "models": [
+        "AF-S NIKKOR 70-200mm f/2.8E FL ED VR",
+        "AF-S 70-200mm f/2.8E FL ED VR"
+      ],
+      "rings": [
+        "gold"
+      ],
+      "mount": "F",
+      "source": "https://imaging.nikon.com/imaging/lineup/lens/f-mount/zoom/telephotozoom/af-s_70-200mmf_28e_fl_ed_vr/",
+      "verification": "Official product photograph inspected; visible gold band.",
+      "source_image": "https://imaging.nikon.com/imaging/lineup/lens/f-mount/zoom/telephotozoom/af-s_70-200mmf_28e_fl_ed_vr/img/product_01_01.jpg"
+    },
+    {
+      "brand": "nikon",
+      "models": [
+        "AF-S NIKKOR 58mm f/1.4G",
+        "AF-S 58mm f/1.4G"
+      ],
+      "rings": [
+        "gold"
+      ],
+      "mount": "F",
+      "source": "https://imaging.nikon.com/imaging/lineup/lens/f-mount/singlefocal/normal/af-s_nikkor58mmf_14g/",
+      "verification": "Official product photograph inspected; visible gold band.",
+      "source_image": "https://imaging.nikon.com/imaging/lineup/lens/f-mount/singlefocal/normal/af-s_nikkor58mmf_14g/img/product_01.jpg"
+    },
+    {
+      "brand": "nikon",
+      "models": [
+        "AF-S NIKKOR 105mm f/1.4E ED",
+        "AF-S 105mm f/1.4E ED"
+      ],
+      "rings": [
+        "gold"
+      ],
+      "mount": "F",
+      "source": "https://imaging.nikon.com/imaging/lineup/lens/f-mount/singlefocal/telephoto/af-s_105mmf_14e_ed/",
+      "verification": "Official product photograph inspected; visible gold band.",
+      "source_image": "https://imaging.nikon.com/imaging/lineup/lens/f-mount/singlefocal/telephoto/af-s_105mmf_14e_ed/img/product_01_01.jpg"
+    },
+    {
+      "brand": "nikon",
+      "models": [
+        "AF-S NIKKOR 24-70mm f/2.8E ED VR",
+        "AF-S 24-70mm f/2.8E ED VR"
+      ],
+      "mount": "F",
+      "rings": [
+        "gold"
+      ],
+      "source": "https://imaging.nikon.com/imaging/lineup/lens/f-mount/zoom/normalzoom/af-s_24-70mmf_28e_ed_vr/",
+      "source_image": "https://imaging.nikon.com/imaging/lineup/lens/f-mount/zoom/normalzoom/af-s_24-70mmf_28e_ed_vr/img/product_s01_01.png",
+      "verification": "Official product photograph inspected; visible gold band."
+    },
+    {
+      "brand": "nikon",
+      "models": [
+        "AF-S NIKKOR 20mm f/1.8G ED",
+        "AF-S 20mm f/1.8G ED"
+      ],
+      "mount": "F",
+      "rings": [
+        "gold"
+      ],
+      "source": "https://imaging.nikon.com/imaging/lineup/lens/f-mount/singlefocal/wide/af-s_20mmf_18g/",
+      "source_image": "https://imaging.nikon.com/imaging/lineup/lens/f-mount/singlefocal/wide/af-s_20mmf_18g/img/product_01_01.jpg",
+      "verification": "Official product photograph inspected; visible gold band."
+    },
+    {
+      "brand": "nikon",
+      "models": [
+        "AF-S NIKKOR 24mm f/1.4G ED",
+        "AF-S 24mm f/1.4G ED"
+      ],
+      "mount": "F",
+      "rings": [
+        "gold"
+      ],
+      "source": "https://imaging.nikon.com/imaging/lineup/lens/f-mount/singlefocal/wide/af-s_24mmf_14g/index.html",
+      "source_image": "https://imaging.nikon.com/imaging/lineup/lens/f-mount/singlefocal/wide/af-s_24mmf_14g/img/product_01_01.jpg",
+      "verification": "Official product photograph inspected; visible gold band."
+    },
+    {
+      "brand": "nikon",
+      "models": [
+        "AF-S NIKKOR 35mm f/1.4G",
+        "AF-S 35mm f/1.4G"
+      ],
+      "mount": "F",
+      "rings": [
+        "gold"
+      ],
+      "source": "https://imaging.nikon.com/imaging/lineup/lens/f-mount/singlefocal/wide/af-s_35mmf_14g/",
+      "source_image": "https://imaging.nikon.com/imaging/lineup/lens/f-mount/singlefocal/wide/af-s_35mmf_14g/img/product_01.jpg",
+      "verification": "Official product photograph inspected; visible gold band."
+    }
+  ],
+  "fixed_lenses": [
+    {
+      "brand": "ricoh",
+      "models": [
+        "GR III",
+        "RICOH GR III",
+        "GR III HDF",
+        "RICOH GR III HDF"
+      ],
+      "lens": "GR LENS 18.3mm F2.8",
+      "lens_make": "RICOH",
+      "source": "https://www.ricoh-imaging.co.jp/english/products/gr-3/spec/"
+    },
+    {
+      "brand": "ricoh",
+      "models": [
+        "GR IIIx",
+        "RICOH GR IIIx",
+        "GR IIIx HDF",
+        "RICOH GR IIIx HDF"
+      ],
+      "lens": "GR LENS 26.1mm F2.8",
+      "lens_make": "RICOH",
+      "source": "https://www.ricoh-imaging.co.jp/english/products/gr-3/spec/"
+    }
+  ]
+}
